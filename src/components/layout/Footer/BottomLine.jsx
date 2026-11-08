@@ -12,11 +12,6 @@ export default function BottomLine() {
       <span>
         {t("copyright", { year: new Date().getFullYear() })}
       </span>
-
-      <Link href="https://www.intersmartsolution.com/" target="_blank" className="flex items-center gap-2">
-        {t("designedBy")}
-        <Image src="/images/intersmart.png" width={110} height={28} alt="InterSmart" />
-      </Link>
     </div>
   );
 }
