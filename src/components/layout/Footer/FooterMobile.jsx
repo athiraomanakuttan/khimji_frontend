@@ -163,10 +163,7 @@ export default function FooterMobile({ data, lang, otherLinks }) {
             <p className="text-white">
               {t("copyright", { year: new Date().getFullYear() })}
             </p>
-            <Link href="https://www.intersmartsolution.com/" target="_blank" className="flex items-center gap-[2px] sm:gap-2">
-              {t("designedBy")}
-              <Image src="/images/intersmart.png" width={110} height={28} alt="InterSmart" />
-            </Link>
+            
           </div>
         </div>
 
